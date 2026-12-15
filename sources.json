@@ -92,6 +92,6 @@
     "basis": "Month of acceptance announcement, not issue date",
     "code": "https://github.com/zzyadad/DA-DETR",
     "metrics": "https://www.sci365.cn/journals/knowledge-based-systems-09507051/",
-    "framework": "da-detr.png"
+    "paper": "assets/papers/DA-DETR.pdf", "framework": "assets/images/da-detr.png"
   }
 }
