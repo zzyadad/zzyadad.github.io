@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{--ink:#102344;--body:#354761;--blue:#1a56ba;--muted:#536784;--line:#dfe7f1;--paper:#fff;--tint:#edf4ff;--pill:#eef1f6;--wash:linear-gradient(112deg,#f6f9fe 8%,#edf4ff 58%,#dbeaff 100%);--bar:rgba(255,255,255,.95);--serif:Georgia,'Times New Roman',serif;color-scheme:light}
+:root{--ink:#102344;--body:#354761;--blue:#1a56ba;--muted:#536784;--line:#dfe7f1;--paper:#fff;--tint:#edf4ff;--pill:#eef1f6;--wash:linear-gradient(112deg,#f9fbff 8%,#f2f7ff 58%,#e4efff 100%);--bar:rgba(255,255,255,.95);--serif:Georgia,'Times New Roman',serif;color-scheme:light}
 .dark{--ink:#f0f5ff;--body:#cbd5e7;--blue:#95bfff;--muted:#a4b2cd;--line:#2a3b55;--paper:#0d1726;--tint:#1a304c;--pill:#25344a;--wash:linear-gradient(112deg,#101e31,#132640 60%,#173969);--bar:rgba(13,23,38,.95);color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{margin:0;color:var(--body);background:var(--paper);font:1rem/1.55 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -27,8 +27,6 @@ a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
 .theme svg+svg,.dark .theme svg:first-child,.menu-toggle{display:none}
 .dark .theme svg+svg{display:block}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--wash);border-bottom:1px solid var(--line)}
-.terrain{position:absolute;width:max(76%,880px);height:126%;right:-3%;top:-8%;z-index:-1;fill:none;stroke:#548be6;stroke-width:.86;opacity:.47;mask-image:linear-gradient(90deg,transparent 4%,#0002 25%,#000b 55%,#000 95%);animation:float 16s ease-in-out alternate infinite}
-@keyframes float{to{transform:translate3d(1%, -4%,0) scale(1.04)}}
 .profile{display:grid;grid-template-columns:1fr 28%;align-items:center;gap:3%;padding-block:clamp(42px,4.2vw,66px)}
 h1,h2{color:var(--ink);font:normal 2.12rem/1.16 var(--serif);letter-spacing:-.035em}
 h1{font-size:clamp(3rem,5vw,4.45rem);letter-spacing:-.031em;word-spacing:.035em}
@@ -111,7 +109,7 @@ sup{line-height:0}
 .profile h1{grid-area:1/1;align-self:end;font-size:clamp(2.3rem,6vw,3.1rem)}
 .affiliation{grid-area:2/1;align-self:start}.portrait{grid-area:1/2/3/3;width:100%;max-width:148px}
 .profile-bio,.profile-links{grid-column:1/-1;max-width:none}
-.terrain{width:95%;height:75%;top:-15%;mask-image:linear-gradient(110deg,transparent 30%,black 100%)}
+
 .publication{grid-template-columns:30% 1fr;gap:20px}.news-list{max-height:200px}.news-list li{grid-template-columns:82px 1fr}
 }
 @media(max-width:640px){
@@ -134,3 +132,30 @@ h3,h3 a{font-size:1.12rem}.publication-links{gap:16px}.publication-links a{font-
 .site-footer{font-size:.84rem}.figure-dialog{padding:13px}.dialog-footer span{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media(min-width:801px){
+  .profile{grid-template-columns:minmax(0,1fr) min(21%,220px);gap:2.5%}
+  .profile-copy{container-type:inline-size}
+  .portrait{width:100%;justify-self:end}
+  .profile-bio{max-width:none;font-size:clamp(1rem,2.17cqi,1.125rem);line-height:1.77;letter-spacing:-.005em}
+  .profile-bio p:first-child{text-wrap:balance}
+}
+
+.hero::before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 74% 110%,#80caff48,transparent 45%),radial-gradient(ellipse at 95% 10%,#839fff36,transparent 36%)}
+
+@media(max-width:800px){
+
+ .profile-bio p:first-child{text-wrap:pretty}
+}
+
+.page-shell{isolation:isolate}
+
+.hero::before{opacity:.58}
+.drawing,.outer-art{pointer-events:none;position:absolute;inset:0;z-index:-1}
+.drawing{width:100%;height:100%;opacity:.52;mask-image:linear-gradient(105deg,#0005,#0006 40%,#000 80%)}
+.outer-art{position:fixed;display:flex;justify-content:space-between;overflow:hidden}
+.outer-art canvas{height:100%;width:max(6%,(100% - 1080px)/2);mask-image:linear-gradient(90deg,black,transparent 99%);opacity:.48;background:linear-gradient(155deg,#9eaaff28,#72cde321 55%,#bfa8ff29)}
+.outer-art canvas+canvas{transform:scaleX(-1)}
+@media(max-width:960px){.outer-art canvas{width:4.5%}}
+@media(max-width:800px){.drawing{mask-image:linear-gradient(210deg,black,#0004 48%,#0001 68%)}}
+@media(max-width:640px){.outer-art canvas{width:5.5%}}
+@media print{.drawing,.outer-art{display:none}}
