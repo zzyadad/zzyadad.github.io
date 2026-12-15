@@ -85,5 +85,13 @@
     "source": "Owner-provided FPM/CFE/FEM/ALM image, confirmed by the owner as this ICASSP 2025 framework in this conversation.",
     "verification": "Owner identification; publisher PDF was unavailable for independent comparison. Original supplied image copied unchanged.",
     "sha256": "b5b8efe4849b2eba6fa104121571edf9f78349f958c297d71d95203c9542e450"
+  },
+  "DA-DETR": {
+    "status": "Accepted",
+    "accepted": "2026-12-13", "news_month": "2026-12",
+    "basis": "Month of acceptance announcement, not issue date",
+    "code": "https://github.com/zzyadad/DA-DETR",
+    "metrics": "https://www.sci365.cn/journals/knowledge-based-systems-09507051/",
+    "framework": "da-detr.png"
   }
 }

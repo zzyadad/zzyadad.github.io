@@ -8,9 +8,9 @@ A buildless academic website for GitHub Pages. Open `index.html` locally; no Nod
 - First-person English introduction on the left, portrait on the right, and official university emblem before the institution line. Email, Google Scholar, and GitHub links sit below the introduction.
 - English page text throughout. Advisor: Professor Guohua Lv. Research interest: Object Detection. The university link, advisor name, and research phrase are bold blue.
 - Standardized paper announcements in News with month-level publication dates, plus the National Scholarship and First-Class Academic Scholarship dated October 2026, as supplied by the owner.
-- Main Publications: HPHF-MMDet, MDPF-Net, MDSF-Det, EGMR-YOLO. Equal first authorship counts as main work.
+- Main Publications: HPHF-MMDet, DA-DETR, MDPF-Net, MDSF-Det, EGMR-YOLO. Equal first authorship counts as main work.
 - Collaborative Publications: PRCV 2025, followed by the ICASSP 2025 paper with its owner-confirmed framework image.
-- Six papers, six framework figures, source-linked gray publication badges, image enlargement, and mobile navigation.
+- Seven papers, seven framework figures, source-linked gray publication badges, image enlargement, and mobile navigation.
 - Motion stops with the system reduced-motion preference and pauses while the page is hidden.
 
 ## Publish to GitHub Pages
@@ -39,10 +39,12 @@ Official guide: https://docs.github.com/en/pages/quickstart
 
 ## Content and verification notes
 
+- [DA-DETR](https://github.com/zzyadad/DA-DETR) was accepted by Knowledge-Based Systems. The framework is rendered from the manuscript figure. [Journal metrics](https://www.sci365.cn/journals/knowledge-based-systems-09507051/).
+
 - The role is **Graduate Student**, with graduate education from **2024 to present**. The owner confirmed Professor Guohua Lv as the advisor and M.S. in Computer Technology as the graduate program. No department or earlier education was inferred. The education period, 2024–Present, is italicized, and the official university emblem appears before the education entry. The redundant role/date subtitle was removed from the profile.
-- News dates use publication months and are sorted newest first: TCSVT 2026.09, ICME 2026.06 (owner-supplied), ICASSP 2026.05, PRCV 2026.01, and ICASSP 2025.04. The IEEE dates are formal issue/proceedings dates, not first-online or acceptance dates.
+- DA-DETR is listed by acceptance month (accepted December 13, 2026). Other news dates use publication months and are sorted newest first: TCSVT 2026.09, ICME 2026.06 (owner-supplied), ICASSP 2026.05, PRCV 2026.01, and ICASSP 2025.04. The IEEE dates are formal issue/proceedings dates, not first-online or acceptance dates.
 - The October scholarship year is interpreted as **2026** from the conversation date.
-- Journal/conference type is shown for all six papers. HPHF-MMDet uses a CAS Zone 1 badge; the conference papers use CCF grades. Conferences do not have Journal Impact Factors.
+- Journal/conference type is shown for all seven papers. HPHF-MMDet and DA-DETR use a CAS Zone 1 badge; the conference papers use CCF grades. Conferences do not have Journal Impact Factors.
 - TCSVT is marked **JIF 10.8 (2025)**, based on the IEEE September 2026 title list. The table states that the 2025 JCR study was released in June 2026.
 - CCF: TCSVT, ICME and ICASSP are B; PRCV is C. These grades follow the accessible official category list. No claim is made that a final seventh-edition PDF was inspected.
 - HPHF-MMDet is labeled **CAS Zone 1**, as requested by the owner and supported by a CAS Shanghai Branch report published on 12 November 2025. The report explicitly describes TCSVT as a CAS Zone 1 journal; it does not identify a classification-table edition or a TOP designation. No CAS division was inferred from JCR Q1.
