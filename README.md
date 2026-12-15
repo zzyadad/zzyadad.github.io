@@ -4,14 +4,14 @@ A buildless academic website for GitHub Pages. Open `index.html` locally; no Nod
 
 ## Current design and content
 
-- Dark navigation, independent white module cards with soft layered shadows and clear spacing, and a quiet animated background. News uses a fixed-height area with an always-visible native scrollbar and keyboard scrolling.
+- Sticky navigation follows About, News, Education and Publications. The profile has an animated line background. News can scroll or expand. A theme switch supports dark mode.
 - First-person English introduction on the left, portrait on the right, and official university emblem before the institution line. Email, Google Scholar, and GitHub links sit below the introduction.
 - English page text throughout. Advisor: Professor Guohua Lv. Research interest: Object Detection. The university link, advisor name, and research phrase are bold blue.
 - Standardized paper announcements in News with month-level publication dates, plus the National Scholarship and First-Class Academic Scholarship dated October 2026, as supplied by the owner.
 - Main Publications: HPHF-MMDet, DA-DETR, MDPF-Net, MDSF-Det, EGMR-YOLO. Equal first authorship counts as main work.
 - Collaborative Publications: PRCV 2025, followed by the ICASSP 2025 paper with its owner-confirmed framework image.
 - Seven papers, seven framework figures, source-linked gray publication badges, image enlargement, and mobile navigation.
-- Motion stops with the system reduced-motion preference and pauses while the page is hidden.
+- The background respects the reduced-motion preference.
 
 ## Publish to GitHub Pages
 
@@ -33,7 +33,7 @@ Official guide: https://docs.github.com/en/pages/quickstart
 | Education | `index.html`, `id="education"` |
 | Publications and groups | `index.html`, `id="publications"` |
 | Styles | `assets/site.css` |
-| Navigation, enlarged figures, animated background | `assets/site.js` |
+| Navigation, enlarged figures, theme and news expansion | `assets/site.js` |
 | Portrait, university emblem, framework figures | `assets/images/` |
 | Classification and impact-factor sources | `sources.json` |
 
@@ -70,5 +70,5 @@ Official guide: https://docs.github.com/en/pages/quickstart
 - PRCV: https://link.springer.com/chapter/10.1007/978-981-95-5755-4_30
 - PRCV manuscript: https://raw.githubusercontent.com/yaobaimiao/UMS-CoSOD/main/paper_id_879.pdf
 
-The design follows the owner's references at https://ruizhao26.github.io/ and https://zhoushen1.github.io/: dark navigation, factual profile, and separate module cards. Personal content and pictures from the reference site were not copied.
+
 The owner confirmed that the previously supplied FPM/CFE/FEM/ALM image is the ICASSP 2025 framework. It was added unchanged and supports the same enlargement interaction as the other figures. This identification is owner-confirmed; the publisher PDF was unavailable for independent comparison.
